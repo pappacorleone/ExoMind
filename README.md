@@ -2,6 +2,8 @@
 
 > AI-powered cognitive architecture combining SPARC methodology, swarm intelligence, and personal knowledge management for enhanced productivity and decision-making.
 
+<!-- Test comment for Devin access verification -->
+
 ## 🚀 Overview
 
 ExoMind is an advanced development environment that integrates:
